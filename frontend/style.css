@@ -128,6 +128,7 @@ button:hover {
   height: 100%;
   border-radius: 50%;
   position: relative;
+  box-sizing: border-box;
   border: 10px solid #c9a227;
   background: conic-gradient(
     #16803c 0deg 9.47deg,
@@ -149,7 +150,7 @@ button:hover {
     #b00020 151.52deg 160.99deg,
     #111 160.99deg 170.46deg,
     #b00020 170.46deg 179.93deg,
-    #111 179.93deg 189.4deg,
+    #16803c 179.93deg 189.4deg,
     #b00020 189.4deg 198.87deg,
     #111 198.87deg 208.34deg,
     #b00020 208.34deg 217.81deg,
@@ -223,8 +224,8 @@ button:hover {
   position: absolute;
   width: 24px;
   height: 24px;
-  left: 148px;
-  top: 148px;
+  left: 138px;
+  top: 138px;
   color: white;
   font-size: 11px;
   font-weight: bold;
@@ -241,10 +242,14 @@ button:hover {
   margin: 25px auto;
 }
 
-.zero {
-  background: #16803c;
-  color: white;
-  font-weight: bold;
+.zeros {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.zeros button {
+  flex: 1;
 }
 
 .number-grid {
@@ -262,8 +267,12 @@ button:hover {
   cursor: pointer;
 }
 
-.roulette-table button:nth-child(even) {
+.roulette-table button.black-number {
   background: #111;
+}
+
+.roulette-table button.zero {
+  background: #16803c;
 }
 
 .roulette-table button:hover,

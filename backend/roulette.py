@@ -8,6 +8,8 @@ RED_NUMBERS = {
 
 WHEEL = ["0", "00"] + [str(number) for number in range(1, 37)]
 
+BET_TYPES = {"straight", "red", "black", "odd", "even"}
+
 def spin_wheel():
     return random.choice(WHEEL)
 
