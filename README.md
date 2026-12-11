@@ -2,7 +2,7 @@
 
 An American roulette game and Monte Carlo simulator with a Python **Flask** REST API backend and a **JavaScript / HTML / CSS** frontend, with balance charts drawn in **Chart.js**.
 
-<!-- Add a screenshot of the game here, e.g.: ![Roulette screenshot](screenshot.png) -->
+![Roulette screenshot](screenshot.png)
 
 ## Features
 
